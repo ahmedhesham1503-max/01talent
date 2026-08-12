@@ -1,4 +1,4 @@
-package main
+package talent
 
 import "fmt"
 
